@@ -250,7 +250,7 @@ tr:first-child th{vertical-align:bottom;white-space:normal;background:#e6eff7;fo
 th:first-child{text-align:left}
 th span{white-space:nowrap}
 td{font-variant-numeric:tabular-nums}
-@media (max-width:480px){body{font-size:15px}th,td{padding:7px 3px}th span{white-space:normal}tr:first-child th{font-size:13px}.top h1{font-size:23px}}
+@media (max-width:480px){body{font-size:15px}th,td{padding:7px 3px}th span{white-space:normal}tr:first-child th{font-size:11.5px}.top h1{font-size:23px}}
 """
 
 
@@ -290,7 +290,8 @@ def page(seasons, reports, today, notice):
             body.append([city, f"<b>{show(r.get('total'))}</b>", show(r.get("snow")),
                          show(r.get("normal")), gap(r.get("total"), r.get("normal")), show(r.get("last"))])
         out.append(table(["City", "Season total", f"Latest snow <span>({short_date(latest)})</span>",
-                          "Normal to date", "Above or below", "Last year to date"], body))
+                          f"Normal through <span>{short_date(latest)}</span>", "Above or below",
+                          f"Last year through <span>{short_date(latest)}</span>"], body))
         if late:
             out.append(f"<p class=\"small\">* {'; '.join(late)}. The newer report was missing.</p>")
 
@@ -324,15 +325,18 @@ def page(seasons, reports, today, notice):
 
     out.append("""<h2>What the terms mean</h2>
 <p><b>Season total:</b> snowfall since July 1, the day the National Weather Service starts each snow season.<br>
-<b>Normal to date:</b> the average snowfall by this date, from the years 1991 to 2020.<br>
+<b>Normal through:</b> the average snowfall from July 1 through the date shown, from the years 1991 to 2020.
+It stays at that date until the next snowfall.<br>
 <b>Above or below:</b> the season total minus the normal.<br>
+<b>Last year through:</b> last season's snowfall through the same date.<br>
 <b>T (trace):</b> snow was seen, but there was too little to measure.<br>
 <b>n/a:</b> the figure was missing from the report.</p>
 <h2>About this page</h2>
 <p>The figures come from the National Weather Service daily climate reports for each city, read through
 the <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a> archive at Iowa State
 University. New reports are checked every morning from October through April and once a month from May
-through September. Recent figures are preliminary, and the Weather Service may correct them later.</p>
+through September. Recent figures are preliminary, and the Weather Service may correct them later.
+Because of late corrections, the snow days may not add up exactly to the season total.</p>
 <p><b>This is not an official National Weather Service page.</b> For forecasts and warnings, go to
 <a href="https://www.weather.gov/">weather.gov</a>.</p>""")
     if VISITOR_CODE:
