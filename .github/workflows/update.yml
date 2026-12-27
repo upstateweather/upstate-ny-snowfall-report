@@ -1,0 +1,64 @@
+name: Update snowfall report
+
+on:
+  schedule:
+    - cron: "17 11 * 10-12,1-4 *"
+    - cron: "17 11 1 5-9 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: snowfall-report
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Read the Weather Service reports
+        id: snow
+        run: python3 snow.py
+
+      - name: Save anything new
+        id: save
+        run: |
+          git add data site
+          if git diff --cached --quiet -- site; then
+            echo "page=same" >> "$GITHUB_OUTPUT"
+          else
+            echo "page=changed" >> "$GITHUB_OUTPUT"
+          fi
+          if git diff --cached --quiet; then
+            echo "No new snow. Nothing to save."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Snowfall update"
+            git push
+          fi
+
+      - name: Prepare the page
+        if: steps.save.outputs.page == 'changed' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Publish the page
+        id: deploy
+        if: steps.save.outputs.page == 'changed' || github.event_name == 'workflow_dispatch'
+        uses: actions/deploy-pages@v5
+
+      - name: Report a problem
+        if: steps.snow.outputs.problem == 'yes'
+        run: |
+          echo "::error::Some Weather Service reports were missing."
+          exit 1
