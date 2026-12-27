@@ -1,0 +1,356 @@
+{
+ "days": {
+  "2026-11-12": {
+   "Albany": {
+    "last": 1.0,
+    "normal": 0.8,
+    "snow": "T",
+    "total": "T"
+   },
+   "Binghamton": {
+    "last": 2.1,
+    "normal": 2.6,
+    "snow": 0.6,
+    "total": 0.6
+   },
+   "Buffalo": {
+    "last": 4.9,
+    "normal": 2.7,
+    "snow": 0.0,
+    "total": 0.0
+   },
+   "Rochester": {
+    "last": 3.9,
+    "normal": 2.0,
+    "snow": 0.0,
+    "total": 0.0
+   },
+   "Syracuse": {
+    "last": 4.4,
+    "normal": 2.4,
+    "snow": 0.3,
+    "total": 0.3
+   }
+  },
+  "2026-11-13": {
+   "Albany": {
+    "last": 1.0,
+    "normal": 0.8,
+    "snow": 0.3,
+    "total": 0.3
+   },
+   "Binghamton": {
+    "last": 2.1,
+    "normal": 2.8,
+    "snow": 1.9,
+    "total": 2.5
+   },
+   "Buffalo": {
+    "last": 4.9,
+    "normal": 2.9,
+    "snow": "T",
+    "total": "T"
+   },
+   "Rochester": {
+    "last": 3.9,
+    "normal": 2.2,
+    "snow": "T",
+    "total": "T"
+   },
+   "Syracuse": {
+    "last": 4.4,
+    "normal": 2.6,
+    "snow": "T",
+    "total": 0.3
+   }
+  },
+  "2026-11-14": {
+   "Albany": {
+    "last": 1.0,
+    "normal": 0.9,
+    "snow": 0.0,
+    "total": 0.3
+   },
+   "Binghamton": {
+    "last": 2.1,
+    "normal": 3.0,
+    "snow": 0.1,
+    "total": 2.6
+   },
+   "Buffalo": {
+    "last": 4.9,
+    "normal": 3.1,
+    "snow": "T",
+    "total": "T"
+   },
+   "Rochester": {
+    "last": 3.9,
+    "normal": 2.5,
+    "snow": "T",
+    "total": "T"
+   },
+   "Syracuse": {
+    "last": 4.4,
+    "normal": 2.9,
+    "snow": "T",
+    "total": 0.3
+   }
+  },
+  "2026-11-24": {
+   "Albany": {
+    "last": 1.7,
+    "normal": 1.9,
+    "snow": 0.0,
+    "total": 0.3
+   },
+   "Binghamton": {
+    "last": 3.5,
+    "normal": 5.5,
+    "snow": "T",
+    "total": 2.6
+   },
+   "Buffalo": {
+    "last": 4.9,
+    "normal": 6.1,
+    "snow": 0.0,
+    "total": "T"
+   },
+   "Rochester": {
+    "last": 4.0,
+    "normal": 5.6,
+    "snow": 0.0,
+    "total": "T"
+   },
+   "Syracuse": {
+    "last": 4.6,
+    "normal": 6.7,
+    "snow": 0.2,
+    "total": 0.5
+   }
+  },
+  "2026-12-12": {
+   "Albany": {
+    "last": 16.0,
+    "normal": 7.2,
+    "snow": 0.0,
+    "total": 0.3
+   },
+   "Binghamton": {
+    "last": 14.4,
+    "normal": 14.3,
+    "snow": 0.0,
+    "total": 2.6
+   },
+   "Buffalo": {
+    "last": 17.6,
+    "normal": 16.6,
+    "snow": 0.0,
+    "total": "T"
+   },
+   "Rochester": {
+    "last": 22.3,
+    "normal": 15.8,
+    "snow": "T",
+    "total": "T"
+   },
+   "Syracuse": {
+    "last": 39.1,
+    "normal": 20.3,
+    "snow": 0.9,
+    "total": 1.4
+   }
+  },
+  "2026-12-16": {
+   "Albany": {
+    "last": 16.3,
+    "normal": 8.9,
+    "snow": 0.5,
+    "total": 0.8
+   },
+   "Binghamton": {
+    "last": 18.7,
+    "normal": 16.6,
+    "snow": 0.7,
+    "total": 3.3
+   },
+   "Buffalo": {
+    "last": 24.8,
+    "normal": 20.1,
+    "snow": "T",
+    "total": "T"
+   },
+   "Rochester": {
+    "last": 24.7,
+    "normal": 18.6,
+    "snow": 1.1,
+    "total": 1.1
+   },
+   "Syracuse": {
+    "last": 41.7,
+    "normal": 24.3,
+    "snow": 0.7,
+    "total": 2.1
+   }
+  },
+  "2026-12-18": {
+   "Albany": {
+    "last": 16.3,
+    "normal": 9.8,
+    "snow": 0.0,
+    "total": 0.8
+   },
+   "Binghamton": {
+    "last": 18.7,
+    "normal": 17.8,
+    "snow": 0.5,
+    "total": 3.8
+   },
+   "Buffalo": {
+    "last": 24.8,
+    "normal": 21.8,
+    "snow": 0.1,
+    "total": 0.1
+   },
+   "Rochester": {
+    "last": 24.7,
+    "normal": 20.1,
+    "snow": 0.3,
+    "total": 1.4
+   },
+   "Syracuse": {
+    "last": 41.7,
+    "normal": 26.4,
+    "snow": 0.2,
+    "total": 2.3
+   }
+  },
+  "2026-12-19": {
+   "Albany": {
+    "last": 16.3,
+    "normal": 10.2,
+    "snow": "T",
+    "total": 0.8
+   },
+   "Binghamton": {
+    "last": 19.0,
+    "normal": 18.4,
+    "snow": "T",
+    "total": 3.8
+   },
+   "Buffalo": {
+    "last": 24.8,
+    "normal": 22.7,
+    "snow": "T",
+    "total": 0.1
+   },
+   "Rochester": {
+    "last": 24.9,
+    "normal": 20.9,
+    "snow": 0.1,
+    "total": 1.5
+   },
+   "Syracuse": {
+    "last": 41.7,
+    "normal": 27.5,
+    "snow": 1.1,
+    "total": 3.4
+   }
+  },
+  "2026-12-20": {
+   "Albany": {
+    "last": 16.3,
+    "normal": 10.7,
+    "snow": 0.3,
+    "total": 1.1
+   },
+   "Binghamton": {
+    "last": 19.1,
+    "normal": 19.0,
+    "snow": 0.4,
+    "total": 4.2
+   },
+   "Buffalo": {
+    "last": 24.8,
+    "normal": 23.6,
+    "snow": 0.1,
+    "total": 0.2
+   },
+   "Rochester": {
+    "last": 25.0,
+    "normal": 21.7,
+    "snow": "T",
+    "total": 1.5
+   },
+   "Syracuse": {
+    "last": 41.9,
+    "normal": 28.6,
+    "snow": "T",
+    "total": 3.4
+   }
+  },
+  "2026-12-24": {
+   "Albany": {
+    "last": 16.4,
+    "normal": 12.7,
+    "snow": 0.0,
+    "total": 1.1
+   },
+   "Binghamton": {
+    "last": 23.0,
+    "normal": 21.5,
+    "snow": 0.5,
+    "total": 4.7
+   },
+   "Buffalo": {
+    "last": 26.6,
+    "normal": 27.4,
+    "snow": "T",
+    "total": 0.2
+   },
+   "Rochester": {
+    "last": 27.3,
+    "normal": 24.9,
+    "snow": "T",
+    "total": 1.6
+   },
+   "Syracuse": {
+    "last": 44.0,
+    "normal": 32.9,
+    "snow": 0.4,
+    "total": 3.8
+   }
+  },
+  "2026-12-25": {
+   "Albany": {
+    "last": 16.4,
+    "normal": 13.2,
+    "snow": "T",
+    "total": 1.1
+   },
+   "Binghamton": {
+    "last": 23.0,
+    "normal": 22.2,
+    "snow": 3.1,
+    "total": 7.8
+   },
+   "Buffalo": {
+    "last": 26.6,
+    "normal": 28.3,
+    "snow": 7.3,
+    "total": 7.5
+   },
+   "Rochester": {
+    "last": 27.3,
+    "normal": 25.7,
+    "snow": 2.4,
+    "total": 4.0
+   },
+   "Syracuse": {
+    "last": 44.0,
+    "normal": 34.0,
+    "snow": 0.8,
+    "total": 4.6
+   }
+  }
+ }
+}
