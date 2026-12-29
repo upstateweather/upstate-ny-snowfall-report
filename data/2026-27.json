@@ -351,6 +351,38 @@
     "snow": 0.8,
     "total": 4.6
    }
+  },
+  "2026-12-28": {
+   "Albany": {
+    "last": 23.0,
+    "normal": 14.6,
+    "snow": "T",
+    "total": 1.1
+   },
+   "Binghamton": {
+    "last": 28.4,
+    "normal": 24.0,
+    "snow": 0.8,
+    "total": 8.6
+   },
+   "Buffalo": {
+    "last": 26.6,
+    "normal": 31.1,
+    "snow": 0.0,
+    "total": 7.5
+   },
+   "Rochester": {
+    "last": 32.5,
+    "normal": 28.1,
+    "snow": 0.4,
+    "total": 4.4
+   },
+   "Syracuse": {
+    "last": 50.1,
+    "normal": 37.3,
+    "snow": "T",
+    "total": 4.6
+   }
   }
  }
 }
