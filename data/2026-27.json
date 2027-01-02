@@ -447,6 +447,38 @@
     "snow": 0.0,
     "total": 4.6
    }
+  },
+  "2027-01-01": {
+   "Albany": {
+    "last": 26.4,
+    "normal": 16.7,
+    "snow": 0.0,
+    "total": 2.8
+   },
+   "Binghamton": {
+    "last": 34.1,
+    "normal": 26.5,
+    "snow": 0.0,
+    "total": 9.1
+   },
+   "Buffalo": {
+    "last": 34.8,
+    "normal": 34.9,
+    "snow": 0.2,
+    "total": 7.7
+   },
+   "Rochester": {
+    "last": 46.7,
+    "normal": 31.3,
+    "snow": 0.1,
+    "total": 5.9
+   },
+   "Syracuse": {
+    "last": 79.2,
+    "normal": 41.6,
+    "snow": 0.0,
+    "total": 4.6
+   }
   }
  }
 }
